@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Editor Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>📸 Photo Editor Online</h1>
+        <p>Edit foto kamu dengan mudah langsung di browser!</p>
+    </header>
+
+    <main>
+        <div class="upload-section">
+            <input type="file" id="upload" accept="image/*">
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div class="buttons">
+            <button onclick="applyFilter('grayscale')">Grayscale</button>
+            <button onclick="applyFilter('invert')">Invert</button>
+            <button onclick="applyFilter('sepia')">Sepia</button>
+            <button onclick="resetImage()">Reset</button>
+            <button onclick="downloadImage()">Download</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Created with ❤️ by Kamu</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
